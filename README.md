@@ -125,3 +125,7 @@
 # HTTP Server with raw node.js
 
 - https://github.com/shohan12727/Next-Level/tree/main/Mod-6(node-server)/Noder-Server
+
+# Event Hive backend 
+
+- https://github.com/shohan12727/EventHive-backend
